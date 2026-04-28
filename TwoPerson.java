@@ -54,17 +54,17 @@ public class TwoPerson {
         chatInputPanel.add(messageField);  // Add to panel
         
         // ==================== SEND BUTTON ================================== 
-        JButton sendButton = new JButton("Send");  // Button to send message
-        sendButton.setBounds(310, 15, 75, 30);  // Position next to text field
+        JButton sendButton = new JButton("Send");  
+        sendButton.setBounds(310, 15, 75, 30);  
         sendButton.setFont(new Font("Arial", Font.BOLD, 12));
-        sendButton.setBackground(new Color(0, 122, 255));  // Blue background
-        sendButton.setForeground(Color.WHITE);  // White text
+        sendButton.setBackground(new Color(0, 122, 255));  
+        sendButton.setForeground(Color.WHITE);
         sendButton.setBorder(BorderFactory.createEmptyBorder());
         chatInputPanel.add(sendButton);  
 
         // ==================== WHAT HAPPENS WHEN CLICK SEND ==========================
-        sendButton.addActionListener(e -> sendMessage());  // When click send button
-        messageField.addActionListener(e -> sendMessage());  // When click Enter key
+        sendButton.addActionListener(e -> sendMessage());  
+        messageField.addActionListener(e -> sendMessage());
         
         // ==================== SHOW THE WINDOW VISIBLE ==========================
         frame.setVisible(true);  

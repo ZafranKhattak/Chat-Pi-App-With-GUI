@@ -94,7 +94,12 @@ public class Main extends JFrame {
         chatHistory.setBackground(Color.WHITE);
         chatHistory.setForeground(Color.BLACK);
         chatHistory.setFont(new Font("Arial" , Font.BOLD , 15));
-
+        chatHistory.addActionListener(e ->
+            {
+                System.out.println("Chat Button Clicked");
+                JOptionPane.showMessageDialog(frame , "Data Save");
+            }
+        );
         panel.add(chatHistory);
         frame.add(panel);
 
@@ -107,6 +112,12 @@ public class Main extends JFrame {
         grpHistory.setForeground(Color.BLACK);
         grpHistory.setFont(new Font("Arial" , Font.BOLD , 15));
 
+        grpHistory.addActionListener(e ->
+            {
+                System.out.println("Group Button Clicked");
+                JOptionPane.showMessageDialog(frame , "Data Saved");
+            }
+        );
         panel.add(grpHistory);
         frame.add(panel);
 
@@ -119,12 +130,18 @@ public class Main extends JFrame {
         info.setForeground(Color.BLACK);
         info.setFont(new Font("Arial" , Font.BOLD , 15));
 
+        info.addActionListener(e -> {
+        
+             Info.main(new String[]{});
+        
+        });
+    
         panel.add(info);
         frame.add(panel);
 
         // =================== LOGOUT ===============================
 
-        JButton log = new JButton("About Info");
+        JButton log = new JButton("Log Out");
         log.setLayout(null);
         log.setBounds(120 , 400 , 180 , 30);
         log.setBackground(Color.WHITE);
